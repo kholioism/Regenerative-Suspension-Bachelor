@@ -3,3 +3,18 @@ Models/CascadedSystem/Resulting Models/Results/HSGAct.mat
 Models/CascadedSystem/Resulting Models/Results/MPCRef.mat
 Models/CascadedSystem/Resulting Models/Results/HSGRef.mat
 Models/CascadedSystem/Resulting Models/Results/Passive.mat
+
+# OS files
+.DS_Store
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.blg
+*.synctex*
+# Simulink caches
+*.slxc
+slprj/
