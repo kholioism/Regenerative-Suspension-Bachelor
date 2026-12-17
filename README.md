@@ -39,9 +39,40 @@ The HSG law commands forces the actuator physically cannot deliver, so its real 
 │           └── Results/                  # KPI scripts, KPI tables and graphs
 ├── Results/                              # comfort, performance and economy plots (MPC and HSG)
 ├── Poster/                               # architecture and converter figures
-├── Presentation/
-└── Literature Review/
+└── Presentation/
 ```
+
+## Key literature
+
+These are the main sources behind the thesis. The papers are linked rather than stored here because most of them are under publisher copyright. The full bibliography is in `Khalid Shehabeldin Bachelor Thesis/bachelor.bib`.
+
+**Regenerative suspension: reviews**
+- Zhang J., Peng Z., Zhang L., Zhang Y. — [A Review on Energy-Regenerative Suspension Systems for Vehicles](https://www.iaeng.org/publication/WCE2013/WCE2013_pp1889-1892.pdf), WCE 2013
+- Lv X. et al. — [Research Review of a Vehicle Energy-Regenerative Suspension System](https://doi.org/10.3390/en13020441), *Energies*, 2020
+- [A Review of Electromagnetic Energy Regenerative Suspension System & Key Technologies](https://doi.org/10.32604/cmes.2022.023092), *CMES*, 2022
+- Demir V. G., Savran E. — [The Role of Regenerative Suspension in Energy-Efficient and Comfortable Electric Vehicle Driving](https://doi.org/10.64808/engineeringperspective.1886607), *Engineering Perspective*, 2026
+
+**Regenerative suspension: design and control**
+- Hsieh C.-Y. — [Energy Harvesting and Control of a Regenerative Suspension System using Switched Mode Converters](https://summit.sfu.ca/item/14897), PhD thesis, Simon Fraser University, 2014
+- Huang B. — [An Energy-Regenerative Vehicle Suspension System: Development, Optimization, and Improvement](https://summit.sfu.ca/item/16653), PhD thesis, Simon Fraser University, 2016
+- Algethami A. — [Regenerative Suspension System Modeling and Control](https://hdl.handle.net/1969.1/173094), PhD dissertation, Texas A&M University, 2017
+- Shi D. et al. — [Design and experiment study of a semi-active energy-regenerative suspension system](https://doi.org/10.1088/0964-1726/24/1/015001), *Smart Materials and Structures*, 2015
+- Casavola A. et al. — [A multiobjective H∞ control strategy for energy harvesting in regenerative vehicle suspension systems](https://doi.org/10.1080/00207179.2017.1293298), *International Journal of Control*, 2018
+- [Research on Energy-Regenerative Performance of Suspension System with Semi-Active Control](https://doi.org/10.1007/s42417-019-00144-x), *Journal of Vibration Engineering & Technologies*, 2019
+- [Research on damping and energy recovery characteristics of a novel mechanical-electrical-hydraulic regenerative suspension system](https://ssrn.com/abstract=4162398), SSRN preprint
+- Alrefaie A. et al. — [Semi-Active Road-Vehicle Dynamics by implementing Neuro-Fuzzy Controlled damper](https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=Semi-Active%20Road-Vehicle%20Dynamics%20by%20implementing%20Neuro-Fuzzy%20Controlled%20damper), CCE 2022
+
+**Electromagnetic damper, ball screw and motor modelling**
+- Kawamoto Y., Suda Y., Inoue H., Kondo T. — [Modeling of Electromagnetic Damper for Automobile Suspension](https://doi.org/10.1299/jsdd.1.524), *Journal of System Design and Dynamics*, 2007
+- Bao W. — [Main Parameters Analysis of Ball Screw Shock Absorber on Suspension System Performance](https://doi.org/10.4271/2015-01-1504), SAE Technical Paper 2015-01-1504
+- Varanasi K. K., Nayfeh S. A. — [The Dynamics of Lead-Screw Drives: Low-Order Modeling and Experiments](https://doi.org/10.1115/1.1771690), *Journal of Dynamic Systems, Measurement, and Control*, 2004
+- [A survey of modeling and control in ball screw feed-drive system](https://doi.org/10.1007/s00170-022-09506-4), *International Journal of Advanced Manufacturing Technology*, 2022
+- Fazdi M. F., Hsueh P.-W. — [Parameters Identification of a Permanent Magnet DC Motor: A Review](https://doi.org/10.3390/electronics12122559), *Electronics*, 2023
+
+**Vehicle model, power electronics and MPC**
+- Maher D., Young P. — [An insight into linear quarter car model accuracy](https://doi.org/10.1080/00423111003631946), *Vehicle System Dynamics*, 2011
+- [Data-Driven Modeling of DC–DC Power Converters](https://doi.org/10.3390/electronics13193890), *Electronics*, 2024
+- Clark W. R. — [Control of a Beam-Hoverboard Self-Transportation System with Model Predictive Control](https://scholar.google.com/scholar?q=%22Control+of+a+Beam-Hoverboard+Self-Transportation+System+with+Model+Predictive+Control%22), MS thesis, Northeastern University
 
 ## Running the models
 
